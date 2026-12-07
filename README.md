@@ -8,7 +8,7 @@ Telegram 上的资源覆盖极广，群组、频道、影视、音乐、文件�
 | 神马搜索 | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | [打开机器人](https://t.me/smss?start=spread_7202424896) |
 | 超级索引 | 发送词语即可搜索关联群组与频道资源 | [打开机器人](https://t.me/CJSY?start=7202424896) |
 | 快搜 | 发送词语即可搜索关联群组与频道资源 | [打开机器人](https://t.me/kuai?start=a_3B44YPB) |
-| 🔍蚂蚁搜索 | Telegram 必备的搜索引擎，帮你轻松找到想要的群组、频道、视频、音乐 | [打开机器人](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) |
+| 蚂蚁搜索 | Telegram 必备的搜索引擎，帮你轻松找到想要的群组、频道、视频、音乐 | [打开机器人](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) |
 | jimux 机器人 | 支持检索群组、频道、影视、音乐、文件等资源 | [打开机器人](https://t.me/jimux?start=ref_7202424896) |
 | RoboSearch 机器人 | 支持检索群组、频道、影视、音乐、文件等资源 | [打开机器人](https://t.me/Robosearchbot?start=7202424896) |
 
