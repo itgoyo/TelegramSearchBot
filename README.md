@@ -11,4 +11,4 @@ Telegram 上的资源覆盖极广，群组、频道、影视、音乐、文件�
 | 🔍蚂蚁搜索 | Telegram 必备的搜索引擎，帮你轻松找到想要的群组、频道、视频、音乐 | [打开机器人](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) |
 | jimux 机器人 | 支持检索群组、频道、影视、音乐、文件等资源 | [打开机器人](https://t.me/jimux?start=ref_7202424896) |
 | RoboSearch 机器人 | 支持检索群组、频道、影视、音乐、文件等资源 | [打开机器人](https://t.me/Robosearchbot?start=7202424896) |
-> 备注：jimux 与 RoboSearch 两条原文案未提供中文名与具体卖点，介绍为通用占位描述，确认后可替换。
+
